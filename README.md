@@ -2,10 +2,10 @@ I work on multimodal models and visual representation learning.
 
 ## Featured projects
 
-[![UniViTAR repository](https://github-stats-extended.vercel.app/api/pin/?username=MM-MVR&repo=UniViTAR&theme=buefy)](https://github.com/MM-MVR/UniViTAR)
-[![LongCat-Flash-Omni repository](https://github-stats-extended.vercel.app/api/pin/?username=meituan-longcat&repo=LongCat-Flash-Omni&theme=buefy)](https://github.com/meituan-longcat/LongCat-Flash-Omni)
-[![MvMHAT repository](https://github-stats-extended.vercel.app/api/pin/?username=realgump&repo=MvMHAT&theme=buefy)](https://github.com/realgump/MvMHAT)
-[![CO-MOT repository](https://github-stats-extended.vercel.app/api/pin/?username=BingfengYan&repo=CO-MOT&theme=buefy)](https://github.com/BingfengYan/CO-MOT)
+[![LongCat-Flash-Omni repository](https://github-stats-extended.vercel.app/api/pin/?username=meituan-longcat&repo=LongCat-Flash-Omni&theme=buefy&description_lines_count=2)](https://github.com/meituan-longcat/LongCat-Flash-Omni)
+[![MvMHAT repository](https://github-stats-extended.vercel.app/api/pin/?username=realgump&repo=MvMHAT&theme=buefy&description_lines_count=2)](https://github.com/realgump/MvMHAT)
+[![UniViTAR repository](https://github-stats-extended.vercel.app/api/pin/?username=MM-MVR&repo=UniViTAR&theme=buefy&description_lines_count=2)](https://github.com/MM-MVR/UniViTAR)
+[![CO-MOT repository](https://github-stats-extended.vercel.app/api/pin/?username=BingfengYan&repo=CO-MOT&theme=buefy&description_lines_count=2)](https://github.com/BingfengYan/CO-MOT)
 
 ## Open-source contributions
 
